@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rohanur &amp; Raisa | Wedding Reception</title>
+<meta property="og:title" content="Rohanur & Raisa's Wedding Reception">
+<meta property="og:description" content="Saturday, 23 January 2027 · Gulshan Shooting Club">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Amiri&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100svh;background:radial-gradient(circle at 50% 20%,#f7dcdc,#c98b93 70%) fixed;color:#6b3f36;font:500 19px/1.5 'Cormorant Garamond',serif;text-align:center;padding:24px 14px 60px;overflow-x:hidden}
+body.shut{height:100svh;overflow:hidden}
+.script{font-family:'Pinyon Script',cursive;font-weight:400}
+.wrap{max-width:400px;margin:0 auto}
+body.shut .wrap{padding-top:calc(50svh - 130px)}
+.rod{position:relative;height:28px;border-radius:14px;z-index:2;background:linear-gradient(#8a6420,#f6dc93 40%,#b88a34 70%,#6e4d14);box-shadow:0 6px 14px #0007}
+.rod:before,.rod:after{content:"";position:absolute;top:-4px;width:18px;height:36px;border-radius:9px;background:radial-gradient(circle at 35% 30%,#ffe9a8,#8a6420)}
+.rod:before{left:-8px}.rod:after{right:-8px}
+.roll{display:grid;grid-template-rows:0fr;transition:grid-template-rows 2.2s cubic-bezier(.6,0,.3,1);margin:-4px 14px}
+.roll>div{overflow:hidden;min-height:0}
+.open .roll{grid-template-rows:1fr}
+.paper{background:linear-gradient(90deg,#efd3cd,#fcf1ec 12%,#fff8f4 50%,#fcf1ec 88%,#efd3cd);padding:34px 16px}
+.frame{border-inline:1px solid #b88a34;outline:1px solid #b88a34;outline-offset:6px;padding:4px 8px}
+.tie{display:block;margin:-6px auto 0;position:relative;z-index:3;width:92px;height:92px;border-radius:50%;cursor:pointer;background:radial-gradient(circle at 35% 30%,#c4717f,#8e4553);border:3px solid #e8c873;color:#f7e2a4;font:36px 'Pinyon Script',cursive;box-shadow:0 0 0 0 #e8c87388;animation:glow 1.8s infinite}
+@keyframes glow{to{box-shadow:0 0 0 18px #e8c87300}}
+.open .tie{display:none}
+.hint{color:#5e2a35;margin-top:22px}.open .hint{display:none}
+section{padding:30px 0;opacity:0;transform:translateY(28px);transition:1s ease}
+section.see{opacity:1;transform:none}
+.ar{font-family:Amiri,serif;font-size:27px}
+.small{letter-spacing:.24em;text-transform:uppercase;font-size:13px;color:#9a7424}
+.name{font-size:48px;line-height:1.15;color:#8e4553;margin:6px 0}
+.par{font-size:17px;font-style:italic}
+.amp{font-size:46px;color:#b88a34}
+hr{border:0;height:14px;width:60%;margin:0 auto;background:linear-gradient(#b88a34,#b88a34) center/100% 1px no-repeat;position:relative}
+hr:after{content:"❖";position:absolute;left:50%;top:-8px;transform:translateX(-50%);background:#fef6f2;padding:0 8px;color:#b88a34;font-size:18px;line-height:30px}
+.arch{margin:14px auto 0;width:220px;border:2px solid #b88a34;outline:1px solid #b88a34;outline-offset:6px;border-radius:120px 120px 8px 8px;padding:42px 10px 22px;background:#8e4553;color:#f7e9c4}
+.arch b{display:block;font-size:92px;line-height:1;color:#f1d38a}
+.count{display:flex;justify-content:center;gap:8px;margin-top:14px}
+.count div{width:62px;height:62px;border-radius:50%;border:1px solid #b88a34;font-size:11px;display:flex;flex-direction:column;justify-content:center;line-height:1.1}
+.count b{font-size:22px}
+.venue{font-size:28px;font-weight:700;line-height:1.2;margin:10px 0}
+.btn{display:inline-block;margin-top:16px;background:#8e4553;color:#f7e2a4;border:1px solid #e8c873;border-radius:40px;padding:11px 28px;text-decoration:none}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body class="shut">
+<main class="wrap" id="wrap">
+  <div class="rod"></div>
+  <div class="roll"><div><div class="paper"><div class="frame">
+    <section>
+      <p class="ar" lang="ar" dir="rtl">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+      <p class="par">In the name of Almighty Allah,<br>the most Beneficent and the most Merciful</p>
+    </section>
+    <hr>
+    <section>
+      <p id="guest" hidden></p>
+      <p class="small">You are cordially invited to the<br>Wedding Reception of</p>
+      <h1 class="name script">Rohanur Rashid</h1>
+      <p class="par">Son of Mohammad Harun<br>&amp; Nurunnahar Munni</p>
+      <p class="amp script">&amp;</p>
+      <h2 class="name script">Raisa Haque Peuli</h2>
+      <p class="par">Daughter of Zeaul Haque Picklu<br>&amp; Poly Akhter Rita</p>
+    </section>
+    <hr>
+    <section>
+      <p class="small">Save the date</p>
+      <div class="arch"><p>Saturday</p><b>23</b><p>January 2027</p><p id="time" hidden></p></div>
+      <div class="count" id="count"></div>
+    </section>
+    <hr>
+    <section>
+      <p class="small">Venue</p>
+      <p class="venue">Gulshan Shooting Club<br>Convention Hall</p>
+      <p>BSSF Convention Hall,<br>Gulshan-1, Dhaka-1212</p>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Gulshan+Shooting+Club+Convention+Hall,+Dhaka">Get directions</a>
+    </section>
+    <hr>
+    <section>
+      <p class="name script">With love &amp; duas</p>
+      <p>We look forward to having you with us.</p>
+    </section>
+  </div></div></div></div>
+  <div class="rod"></div>
+  <button class="tie" id="tie" aria-label="Open the invitation">R&amp;R</button>
+  <p class="hint">Tap to unroll</p>
+</main>
+<script>
+const TIME = ""; // add the time here, e.g. "7:00 pm onwards"
+const t = document.getElementById('time'); t.textContent = TIME; t.hidden = !TIME;
+
+// Personal greeting: add ?to=Name at the end of the link
+const to = new URLSearchParams(location.search).get('to');
+if (to) { const g = document.getElementById('guest'); g.textContent = 'Dear ' + to + ','; g.hidden = false; }
+
+document.getElementById('tie').onclick = () => {
+  document.getElementById('wrap').classList.add('open');
+  document.body.classList.remove('shut');
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('see'); }), {threshold:.15});
+  setTimeout(() => document.querySelectorAll('section').forEach(s => io.observe(s)), 500);
+};
+
+function tick(){
+  const s = Math.max(0, new Date("2027-01-23T00:00:00+06:00") - Date.now()) / 1000;
+  document.getElementById('count').innerHTML = [['Days',s/86400],['Hours',s/3600%24],['Mins',s/60%60],['Secs',s%60]]
+    .map(([l,v]) => `<div><b>${Math.floor(v)}</b>${l}</div>`).join('');
+}
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
